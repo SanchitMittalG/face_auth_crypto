@@ -1,0 +1,173 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# pyenv
+.python-version
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.virtualenv
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# Project specific
+# Crypto keys (IMPORTANT: Don't commit these!)
+crypto.key
+*.key
+
+# Face keys directory (contains user encryption keys - SENSITIVE!)
+face_key/
+!face_key/.gitkeep
+
+# Face data (personal/biometric data - don't commit)
+face_data/
+!face_data/.gitkeep
+
+# Trained models (can be large, regenerate instead)
+models/
+!models/.gitkeep
+
+# Encrypted files
+encrypted_files/
+!encrypted_files/.gitkeep
+test_encrypted/
+
+# Logs
+*.log
+logs/
+face_auth_crypto.log
+face_auth_gui.log
+
+# Temporary files
+temp/
+tmp/
+*.tmp
+*.temp
+temp_auth.jpg
+temp_*.jpg
+
+# Backup files
+backup/
+*.bak
+*.backup
+*.old
+
+# Test files (if you have test data)
+test/
+*.test
+
+# Media files
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.mp4
+*.avi
+*.mov
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Configuration files with sensitive data
+config.ini
+settings.json
+secrets.json
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# Documentation folder (internal docs, not for GitHub)
+docs/
+!docs/.gitkeep
+
+# Windows specific
+desktop.ini
+$RECYCLE.BIN/
+
+# macOS specific
+.AppleDouble
+.LSOverride
+Icon?
+
+# Linux specific
+*~
+.nfs*
